@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 74" fill="none">
+  <!-- Outer ring arc: center (37,37), outer r=33, inner r=21, 315°→195° clockwise (240°) -->
+  <path d="M 60.3 13.7 A 33 33 0 1 1 5.1 45.5 L 15.8 42.7 A 22 22 0 0 0 52.6 21.4 Z" fill="#FF1F3D"/>
+
+  <!-- Inner crescent: center (29,37), outer r=15, inner r=7, 300°→185° clockwise (245°) -->
+  <path d="M 36.5 24 A 15 15 0 1 1 14.1 38.3 L 22.0 37.6 A 7 7 0 0 0 32.5 30.9 Z" fill="#FF1F3D"/>
+
+  <!-- sats wordmark — rounded bold sans-serif -->
+  <text x="82" y="53" font-family="Arial Rounded MT Bold, Arial Black, Arial, sans-serif"
+        font-weight="900" font-size="42" fill="#FF1F3D" letter-spacing="-1">sats</text>
+</svg>
